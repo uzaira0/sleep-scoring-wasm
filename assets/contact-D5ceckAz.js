@@ -1,1 +1,0 @@
-import{n as t,t as o}from"./contact-CE3JXiKb.js";export{t as ContactPage};
