@@ -1,1 +1,0 @@
-import{n as r}from"./rolldown-runtime-Bb4YlvBr.js";import{Tn as o}from"./vendor-CNY5q9vl.js";import{g as n,h as s}from"./local-data-source-sync-DVvE-gFn.js";var t=r(o(),1);function a(){return(0,t.useSyncExternalStore)(n,s,s)}export{a as t};

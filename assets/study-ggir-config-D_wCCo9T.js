@@ -1,1 +1,0 @@
-import{s as t}from"./study-ggir-config-Dney1X-0.js";import{G as r}from"./db-Wx8Rayfa.js";async function s(s){return t((await r(s))?.extraSettings)}export{s as t};
