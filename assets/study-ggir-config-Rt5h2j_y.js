@@ -1,0 +1,1 @@
+import{s as t}from"./study-ggir-config-DIAJDDCk.js";import{W as r}from"./db-BOcwM_1W.js";async function s(s){return t((await r(s))?.extraSettings)}export{s as t};
