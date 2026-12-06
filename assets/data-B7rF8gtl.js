@@ -1,0 +1,1 @@
+import{t}from"./data-BKEGsZv9.js";export{t as actiwareData};
