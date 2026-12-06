@@ -1,1 +1,0 @@
-import{n as t,t as o}from"./contact-DX_7xDJV.js";export{t as ContactPage};

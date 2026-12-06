@@ -1,0 +1,1 @@
+import{s as t}from"./study-ggir-config-DiRkDHxu.js";import{_i as r}from"./db-C12tikai.js";async function s(s){return t((await r(s))?.extraSettings)}export{s as t};
