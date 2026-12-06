@@ -1,0 +1,1 @@
+import{a,i as s,n as r,r as o,t as i}from"./file-row-Crf_rC00.js";export{i as getActiwareFileData};

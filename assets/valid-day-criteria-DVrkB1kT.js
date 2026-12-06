@@ -1,0 +1,1 @@
+import{m as r}from"./settings-registry-BcZ7HP6l.js";var t=r.valid_day_criteria;export{t};
