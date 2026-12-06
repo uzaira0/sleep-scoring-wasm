@@ -1,1 +1,0 @@
-import{a,i as s,n as r,r as o,t as i}from"./file-row-CMYmxHar.js";export{i as getActiwareFileData};

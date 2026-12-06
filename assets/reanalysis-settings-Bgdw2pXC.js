@@ -1,1 +1,0 @@
-import{j as a}from"./placement-request-BlZxkWu-.js";import{C as s,b as r}from"./per-source-defaults-CXK1HkoC.js";import{a as o,s as i}from"./local-processing-options-CuZACLxJ.js";function e(e){return{paradigm:s(e.analysis_paradigm),overrides:r(e.actiware_analysis),proposal:a(e.actiware_rest_proposal),hasib:i(o(e))?.hasibVariants}}export{e as t};
