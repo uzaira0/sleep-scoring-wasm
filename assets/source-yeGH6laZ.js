@@ -1,0 +1,1 @@
+import{y as r}from"./per-source-defaults-CXK1HkoC.js";function t(t){return!r(t)}export{t};

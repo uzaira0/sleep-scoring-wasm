@@ -1,0 +1,1 @@
+import{a as s,i as a,n as o,o as r,r as t,s as e,t as i}from"./workspace-switch-DrEUo1Hj.js";export{t as runWorkspaceScopeChange};
