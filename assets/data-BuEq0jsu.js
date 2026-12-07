@@ -1,1 +1,0 @@
-import{t}from"./data-jQUpGker.js";export{t as actiwareData};

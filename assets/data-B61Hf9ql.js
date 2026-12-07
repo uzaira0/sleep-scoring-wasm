@@ -1,0 +1,1 @@
+import{t}from"./data-CedDKvet.js";export{t as actiwareData};
