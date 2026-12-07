@@ -1,0 +1,1 @@
+import{t}from"./data-DG4cwRtj.js";export{t as actiwareData};
