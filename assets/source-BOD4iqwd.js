@@ -1,0 +1,1 @@
+import{b as r}from"./per-source-defaults-BEDEWrCH.js";function t(t){return!r(t)}export{t};
